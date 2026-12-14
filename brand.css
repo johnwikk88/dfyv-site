@@ -1,0 +1,24 @@
+html{scroll-padding-top:10px}
+body{font-family:Arial,sans-serif}
+header{height:108px}
+header .brand{width:400px;aspect-ratio:6.3;overflow:hidden;display:grid;place-items:center;position:relative}
+header .brand img{position:absolute;width:114%;max-width:none;top:50%;left:50%;transform:translate(-50.5%,-52%)}
+h1,h2{font-family:Arial,sans-serif;font-weight:900;letter-spacing:-.065em;line-height:1.02;text-wrap:balance}
+h1{font-size:min(5.55vw,73px)}
+h2{font-size:clamp(36px,4.4vw,60px)}
+em{font-style:normal}
+small{display:flex;align-items:center;gap:10px;letter-spacing:1.65px;line-height:1.4}
+small:before{content:"";width:30px;height:3px;background:#db1225;flex:none}
+button,.cta,nav a:last-child,article button{border-radius:9px}
+.cta{padding:18px 25px}
+main p{font-size:1.12rem;line-height:1.6}
+.stage{border-radius:16px}
+.stage i:after{color:#08163f;box-shadow:0 2px 14px #07163f44}
+figcaption span{font-weight:bold}
+#gallery{border-top:5px solid #cb0b1b}
+#gallery .filters button{border-color:#647197}
+#gallery .filters button.active{background:white;color:#08163f;border-color:white}
+#gallery small:before{background:#ff3848}
+#options button.active{color:white}
+#summary{border-color:#cb0b1b}
+@media(max-width:740px){header{height:auto;flex-wrap:wrap;gap:17px;padding:18px 0 12px}header .brand{width:min(95%,380px);max-width:100%;margin:auto}header nav{width:100%;font-size:15px}h1{font-size:min(11.55vw,68px)}main small{font-size:11px;letter-spacing:1px}main p{font-size:1rem}main .cta{display:block;text-align:center}main{padding-top:32px}}
