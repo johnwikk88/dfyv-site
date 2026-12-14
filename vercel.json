@@ -1,4 +1,21 @@
 {
   "cleanUrls": true,
-  "trailingSlash": false
+  "trailingSlash": false,
+  "redirects": [
+    {
+      "source": "/tier-1",
+      "destination": "/#packages",
+      "permanent": true
+    },
+    {
+      "source": "/tier-2",
+      "destination": "/#packages",
+      "permanent": true
+    },
+    {
+      "source": "/tier-3",
+      "destination": "/#packages",
+      "permanent": true
+    }
+  ]
 }
