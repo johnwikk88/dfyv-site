@@ -3,6 +3,72 @@
   "trailingSlash": false,
   "redirects": [
     {
+      "source": "/:path*",
+      "has": [
+        {
+          "type": "host",
+          "value": "johnwikk88-dfyv-site.vercel.app"
+        }
+      ],
+      "destination": "https://www.dfyvisuals.com/:path*",
+      "permanent": true
+    },
+    {
+      "source": "/:path*",
+      "has": [
+        {
+          "type": "host",
+          "value": "johnwikk88-dfyv-site-done-for-you-visuals.vercel.app"
+        }
+      ],
+      "destination": "https://www.dfyvisuals.com/:path*",
+      "permanent": true
+    },
+    {
+      "source": "/:path*",
+      "has": [
+        {
+          "type": "host",
+          "value": "johnwikk88-dfyv-site-git-main-done-for-you-visuals.vercel.app"
+        }
+      ],
+      "destination": "https://www.dfyvisuals.com/:path*",
+      "permanent": true
+    },
+    {
+      "source": "/:path*",
+      "has": [
+        {
+          "type": "host",
+          "value": "dfyv-site.vercel.app"
+        }
+      ],
+      "destination": "https://www.dfyvisuals.com/:path*",
+      "permanent": true
+    },
+    {
+      "source": "/:path*",
+      "has": [
+        {
+          "type": "host",
+          "value": "dfyv-site-done-for-you-visuals.vercel.app"
+        }
+      ],
+      "destination": "https://www.dfyvisuals.com/:path*",
+      "permanent": true
+    },
+    {
+      "source": "/:path*",
+      "has": [
+        {
+          "type": "host",
+          "value": "dfyv-site-git-main-done-for-you-visuals.vercel.app"
+        }
+      ],
+      "destination": "https://www.dfyvisuals.com/:path*",
+      "permanent": true
+    },
+    {
       "source": "/tier-1",
       "destination": "/premium#plan-1",
       "permanent": false

@@ -655,7 +655,7 @@ h3.section {
 .cta-link {
   display: block;
   text-decoration: none !important;
-  color: inherit !important;
+  color: white !important;
 }
 .cta-link:hover { filter: brightness(1.05); }
 .btn.gold {
@@ -1366,3 +1366,8 @@ h3.section {
 .price-card { box-shadow: var(--shadow); }
 .tier-card { box-shadow: var(--shadow); }
 a:hover { text-underline-offset: 3px; }
+
+.brand-left {flex-wrap:wrap; max-width:100%;gap:10px 20px}
+.brand-left img.logo {width:min(410px,100%);height:auto;max-width:100%;border-radius:0;background:white;box-shadow:none}
+.cta.cta-link, .cta a {color:white!important}
+.pager a.next {color:#fff!important}
