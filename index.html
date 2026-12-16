@@ -27,14 +27,35 @@ function showGroup(g){grid.replaceChildren();Array.from(filters.children).forEac
 summary{cursor:pointer;font-weight:bold}#pricing details p{max-width:720px}
 #pricing article strong{letter-spacing:-.6px}
 @media(max-width:600px){#pricing .sample{gap:7px}.sample span{font-size:12px}#options button{font-size:13px;padding:12px 9px}#pricing article button{font-size:14px}}
-</style><div id=packages></div><section id=pricing><small>One-time packages</small><h2>Start with one product.</h2><p>Every package includes human review and commercial usage rights.</p><div id=plans></div><a href="/premium" style="display:block;background:#08163f;color:white;padding:24px;border-radius:18px;margin:24px 0;text-decoration:none;font:17px/1.5 Arial"><b style="font-size:25px;color:white">Need more?</b><br>Explore larger campaigns, monthly content and logo design →</a><a href="/brief">Already ordered? Send your project brief →</a><details><summary>What photos should I send?</summary><p>Start with a clear phone photo of your product in natural light. Include another angle if the label, texture or shape matters. Tell us where you’ll use the images and which details must stay exactly as they are.</p><button onclick="openForm('Photo review')">Ask about my photos</button></details></section>
+</style><div id=packages></div><section id=pricing><small>One-time packages</small><h2>Start with one product.</h2><p>Every package includes human review and commercial usage rights.</p><style>#plans article{flex-wrap:wrap}#plans .buy{font:bold 16px Arial;background:#b71733;color:white;border-radius:28px;padding:14px 22px;text-decoration:none}#plans button{background:transparent;color:#08163f;text-decoration:underline;padding:12px 4px}@media(max-width:800px){#plans article div{flex:1 0 100%}#plans article{justify-content:flex-start;gap:12px}#plans article button{font-size:14px}}</style><div id=plans></div><a href="/premium" style="display:block;background:#08163f;color:white;padding:24px;border-radius:18px;margin:24px 0;text-decoration:none;font:17px/1.5 Arial"><b style="font-size:25px;color:white">Need more?</b><br>Explore larger campaigns, monthly content and logo design →</a><a href="/brief">Already ordered? Send your project brief →</a><details><summary>What photos should I send?</summary><p>Start with a clear phone photo of your product in natural light. Include another angle if the label, texture or shape matters. Tell us where you’ll use the images and which details must stay exactly as they are.</p><button onclick="openForm('Photo review')">Ask about my photos</button></details></section>
 <footer id=contact><div><a href="mailto:hello@dfyvisuals.com">hello@dfyvisuals.com</a> · <a href="tel:+18188615616">(818) 861-5616</a><p><a href="process.html">How it works</a> · <a href="gallery.html">Gallery</a> · <a href="examples.html">Examples</a> · <a href="next-steps.html">Start a project</a></p><a href="https://www.linkedin.com/in/john-bergier-709b703a4/">LinkedIn</a> · <a href="https://www.instagram.com/dfyvisualco/">Instagram</a> · <a href="https://x.com/DFYVisualCo">X</a> · <a href="https://nextdoor.com/page/don-for-you-visuals-los-angeles-ca/">Nextdoor</a></div><div>Done For You Visuals · Van Nuys, CA</div><button onclick="openForm('General inquiry')">Ask about a project</button></footer>
 <dialog id=modal><button aria-label=Close onclick="modal.close()">×</button><h3 id=title></h3><form id=brief><label>Business name<input required maxlength=80></label><label>Email<input type=email required></label><label>What would you like to show off?<textarea required rows=3 placeholder="Our new almond croissant for Instagram"></textarea></label><button>Open email draft</button></form><output id=result></output><p>Send the draft in your email app or email <a href="mailto:hello@dfyvisuals.com">hello@dfyvisuals.com</a>.</p></dialog>
 <script>
+const checkout={"Starter":"https://buy.stripe.com/9B6bJ08ulgsvh2e2Ldd7q0a","Business":"https://buy.stripe.com/aFa4gyeSJ3FJdQ2fxZd7q0b","Premium":"https://buy.stripe.com/fZu28qaCtgsvfYa71td7q0c"};
 function packageRow(container,name,price,desc){
 let row=document.createElement('article')
 row.innerHTML='<div><strong>'+name+'</strong><p>'+desc+'</p></div><span>$'+price+'</span><button>Ask about '+name+'</button>'
 row.querySelector('button').onclick=()=>openForm(name+' · $'+price)
+const buy=document.createElement('a')
+buy.href=checkout[name]
+buy.className='buy'
+buy.textContent='Buy now'
+buy.setAttribute('aria-label','Buy '+name+' for }
+packageRow(plans,'Starter','69','3 custom visuals and 1 revision round.')
+packageRow(plans,'Business','149','8 custom visuals and 2 revision rounds.')
+packageRow(plans,'Premium','249','16 custom visuals and 2 revision rounds.')
+function openForm(name){document.getElementById('title').textContent=name;result.textContent='';brief.hidden=false;modal.showModal()}
+brief.onsubmit=e=>{e.preventDefault();const [business,email,details]=brief.elements;location.href='mailto:hello@dfyvisuals.com?subject='+encodeURIComponent('DFY Visuals — '+document.getElementById('title').textContent)+'&body='+encodeURIComponent([business.value,email.value,details.value].join('\n\n'))}
+</script><!-- Vercel Web Analytics -->
+  <script>
+    window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };
+  </script>
+  <script defer src="/_vercel/insights/script.js"></script>
+
+</body>
+</html>
++price)
+row.insertBefore(buy,row.querySelector('button'))
 container.append(row)}
 packageRow(plans,'Starter','69','3 custom visuals and 1 revision round.')
 packageRow(plans,'Business','149','8 custom visuals and 2 revision rounds.')
