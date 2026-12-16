@@ -4,18 +4,18 @@
   "redirects": [
     {
       "source": "/tier-1",
-      "destination": "/#packages",
-      "permanent": true
+      "destination": "/premium#plan-1",
+      "permanent": false
     },
     {
       "source": "/tier-2",
-      "destination": "/#packages",
-      "permanent": true
+      "destination": "/premium#plan-7",
+      "permanent": false
     },
     {
       "source": "/tier-3",
-      "destination": "/#packages",
-      "permanent": true
+      "destination": "/premium#plan-8",
+      "permanent": false
     }
   ]
 }
